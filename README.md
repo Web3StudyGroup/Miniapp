@@ -1,0 +1,2 @@
+# Miniapp
+farcaster Mini app
